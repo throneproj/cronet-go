@@ -1,4 +1,4 @@
 [submodule "naiveproxy"]
 	path = naiveproxy
 	url = https://github.com/throneproj/naiveproxy.git
-	branch = throne/72a06c9
+	branch = throne/467414d
